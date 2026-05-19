@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OctoAcme Media Library</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">OctoAcme knowledge hub</p>
+      <h1>Photos and documents in one simple website</h1>
+      <p class="intro">
+        Browse a small gallery of project visuals and open the documents that
+        support planning, delivery, and release work.
+      </p>
+    </header>
+
+    <main>
+      <section aria-labelledby="photos-title" class="section">
+        <div class="section-heading">
+          <h2 id="photos-title">Photo gallery</h2>
+          <p>Selected visuals from the repository.</p>
+        </div>
+        <div class="photo-grid">
+          <figure class="card">
+            <img
+              src=".github/images/copilot-spaces-create-space.png"
+              alt="Copilot Spaces create space screen"
+            />
+            <figcaption>Create a space for shared context.</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              src=".github/images/add-sources-repository-files.png"
+              alt="Add repository files to Copilot Spaces"
+            />
+            <figcaption>Add repository files as space sources.</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              src=".github/images/copilot-spaces-conversation-summary-output.png"
+              alt="Copilot Spaces conversation summary output"
+            />
+            <figcaption>Summaries make knowledge easy to reuse.</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              src=".github/images/view-pull-request.png"
+              alt="View pull request screen"
+            />
+            <figcaption>Review updates before they are merged.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="documents-title" class="section">
+        <div class="section-heading">
+          <h2 id="documents-title">Documents</h2>
+          <p>Open the project guides stored in this repository.</p>
+        </div>
+        <div class="document-grid">
+          <article class="card document-card">
+            <h3>Project management overview</h3>
+            <p>
+              A concise introduction to OctoAcme roles, lifecycle stages, and
+              core delivery artifacts.
+            </p>
+            <a href="docs/octoacme-project-management-overview.md"
+              >Open document</a
+            >
+          </article>
+          <article class="card document-card">
+            <h3>Project initiation guide</h3>
+            <p>
+              Covers the early validation steps, stakeholders, timelines, and
+              go/no-go planning decisions.
+            </p>
+            <a href="docs/octoacme-project-initiation.md">Open document</a>
+          </article>
+          <article class="card document-card">
+            <h3>Project planning guide</h3>
+            <p>
+              Breaks approved work into shippable increments, acceptance
+              criteria, and milestones.
+            </p>
+            <a href="docs/octoacme-project-planning.md">Open document</a>
+          </article>
+          <article class="card document-card">
+            <h3>Release and deployment guide</h3>
+            <p>
+              Summarizes release readiness, deployment tasks, and production
+              verification steps.
+            </p>
+            <a href="docs/octoacme-release-and-deployment.md">Open document</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

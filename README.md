@@ -2,6 +2,10 @@
 
 Learn how Copilot Spaces can scale institutional knowledge and streamline organizational processes.
 
+## Simple website
+
+This repository now includes a simple static website at `/index.html` that displays selected photos from `.github/images` and quick links to the process documents in `/docs`.
+
 ## What are Copilot Spaces?
 
 - Copilot Spaces let you organize the context that Copilot uses to answer your questions.
